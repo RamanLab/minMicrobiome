@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "minMicrobiome"
+type: software
+abstract: "Find the smallest subsets of a large microbial community that still carry out a chosen function, such as short-chain fatty acid production, while keeping most of its growth."
+authors:
+  - given-names: "Aswathy"
+    family-names: "Raghu"
+  - given-names: "Indumathi"
+    family-names: "Palanikumar"
+  - given-names: "Karthik"
+    family-names: "Raman"
+repository-code: "https://github.com/RamanLab/minMicrobiome"
+url: "https://ramanlab.github.io/software/minmicrobiome/"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Designing function-specific minimal microbiomes from large microbial communities"
+  authors:
+    - given-names: "Aswathy"
+      family-names: "Raghu"
+    - given-names: "Indumathi"
+      family-names: "Palanikumar"
+    - given-names: "Karthik"
+      family-names: "Raman"
+  journal: "npj Systems Biology and Applications"
+  year: 2024
+  volume: "10"
+  start: "46"
+  doi: "10.1038/s41540-024-00373-1"
+

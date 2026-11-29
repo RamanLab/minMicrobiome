@@ -1,4 +1,6 @@
 # minMicrobiome
+
+[![Paper](https://img.shields.io/badge/npj_Systems_Biology_and_Applications-10.1038%2Fs41540--024--00373--1-2ea44f)](https://doi.org/10.1038/s41540-024-00373-1) [![Project page](https://img.shields.io/badge/Project_page-ramanlab.github.io-ee2128)](https://ramanlab.github.io/software/minmicrobiome/) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 minMicrobiome is an algorithm to identify minimal microbiomes that are capable of a given functionality (metabolite production) from a large community of microbes, using a constraint-based approach. To arrive at a minimal microbiome, sequential deletion of member species is done and is followed by solving a mixed integer linear programming problem (MILP) with the objective to minimize L1 norm of the membership vector. minMicrobiome function accepts the type of functionality to be retained as one of the input parameters. The identified minimal microbiome need not be unique and running multiple iterations of the algorithm can yield more possible minimal microbiomes.
 
 ## Requirements
@@ -36,5 +38,27 @@ _modelCom_ - a community model of AGORA models created using the COBRA toolbox f
 
 ### Outputs
 1.  _solutionPert_: a cell containing the identified minimal microbiomes after running the specified number of iterations (No. of minimal microbiomes calculated <= no. of iterations) 
-2.  _supp_out_: the additional output containing  the list of all distinct minimal microbiomes identified, maximum production rate by each of them if applicable, the full community growth rate (_gr_max_), maximum individual growth rates and maximum SCFA production (_max_scfa_) of the original community, and the list of organisms removed during the initial deletion 
+2.  _supp_out_: the additional output containing  the list of all distinct minimal microbiomes identified, maximum production rate by each of them if applicable, the full community growth rate (_gr_max_), maximum individual growth rates and maximum SCFA production (_max_scfa_) of the original community, and the list of organisms removed during the initial deletion
 
+## Citation
+
+If you use minMicrobiome in your work, please cite:
+
+> Aswathy Raghu, Indumathi Palanikumar, Karthik Raman (2024). Designing function-specific minimal microbiomes from large microbial communities. *npj Systems Biology and Applications* **10**:46. [doi:10.1038/s41540-024-00373-1](https://doi.org/10.1038/s41540-024-00373-1)
+
+```bibtex
+@article{Raghu2024Designing,
+  author  = {Aswathy Raghu and Indumathi Palanikumar and Karthik Raman},
+  title   = {Designing function-specific minimal microbiomes from large microbial communities},
+  journal = {npj Systems Biology and Applications},
+  year    = {2024},
+  volume  = {10},
+  pages   = {46},
+  doi     = {10.1038/s41540-024-00373-1}
+}
+```
+
+## Learn more
+
+- **Project page:** [ramanlab.github.io/software/minmicrobiome](https://ramanlab.github.io/software/minmicrobiome/): an overview, how others have used it, and related publications
+- **Lab:** [Computational Systems Biology Lab, IIT Madras](https://ramanlab.github.io/)
